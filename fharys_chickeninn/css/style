@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #fff8f0;
+}
+
+div {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 15px;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+img {
+    border-radius: 10px;
+}
+
+button {
+    background-color: orange;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
